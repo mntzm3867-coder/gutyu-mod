@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "minecraft:amethyst_shard" }, { "item": "minecraft:iron_ingot" } ],
+  "result": { "item": "gutyu:object_object_6", "count": 1 }
+}
